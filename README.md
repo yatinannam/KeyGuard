@@ -96,13 +96,13 @@ KeyGuard/
 
 ## Installation and Setup
 
-### Backend Setup
+### 1. Backend Setup
 ```bash
 cd backend
 python -m venv venv
 ```
 
-### Activate virtual environment
+### 2. Activate virtual environment
 Windows:
 ```
 .\venv\Scripts\Activate.ps1
@@ -120,7 +120,7 @@ Backend will run at:
 http://localhost:5000
 ```
 
-### Frontend Setup
+### 3. Frontend Setup
 ```
 cd frontend
 npm install
@@ -131,7 +131,7 @@ Frontend will run at:
 http://localhost:5173
 ```
 
-### Run the Keystroke Simulator
+### 4. Run the Keystroke Simulator
 ```
 cd backend
 source venv/bin/activate
