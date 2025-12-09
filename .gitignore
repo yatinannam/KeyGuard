@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+env/
+venv/
+*.egg-info/
+.env
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite
+
+# data / logs (keep keystrokes local)
+backend/data/keystrokes.json
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
